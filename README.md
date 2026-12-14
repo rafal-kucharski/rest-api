@@ -1,11 +1,8 @@
 # RestAPI - Based on Laravel with Docker
-[![Build Status](https://travis-ci.com/nicp0nim/rest-api.svg?branch=master)](https://travis-ci.com/nicp0nim/rest-api)
-![Release](https://img.shields.io/github/release/nicp0nim/rest-api)
-![Code Size](https://img.shields.io/github/languages/code-size/nicp0nim/rest-api)
-![Last commit](https://img.shields.io/github/last-commit/nicp0nim/rest-api)
-[![License](https://img.shields.io/github/license/nicp0nim/rest-api)](https://github.com/nicp0nim/rest-api/blob/master/LICENSE)
 
-Laravel 6.0 Restful API boiler plate with:
+> **Archived.** A Laravel 6 REST API boilerplate I built in 2019–2020. It is no longer maintained and stays here for reference.
+
+Laravel 6.0 REST API boilerplate with:
 <small>
  - auth;
  - roles;
